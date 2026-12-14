@@ -1,0 +1,22 @@
+name: Idea
+description: Propón un mapa, una criatura, una caja sorpresa o cualquier mejora
+labels: [idea]
+body:
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: ¿Qué propones?
+      options: [Mapa, Criatura o jefe, Caja sorpresa, Tipo de tramo, Otra cosa]
+    validations: {required: true}
+  - type: textarea
+    id: idea
+    attributes:
+      label: Cuéntala
+      description: Cómo se vería, cómo afecta a la carrera y por qué sería divertida. Un dibujo ayuda.
+    validations: {required: true}
+  - type: checkboxes
+    id: hacerla
+    attributes:
+      label: ¿Quieres hacerla tú?
+      options:
+        - label: Sí, me gustaría programarla
